@@ -1,0 +1,12 @@
+# Fişiere temporare Office
+~$*
+
+# Fişiere sistem și temporare
+*. log
+.DS_Store
+Thumbs. db
+
+# Dependențe (dacă există)
+node_modules/
+bin/
+obj/
